@@ -38,7 +38,6 @@ EN
 ![howToLaunch_browser1](img/howToLaunchBrowser/howToLaunch_browser1.png)<br>
 2. Unzip the project to any convenient place. Open it in a code editor if needed.
 
-![howToLaunch_browser2](img/howToLaunchBrowser/howToLaunch_browser2.png)
 </details>
 
 RU
@@ -83,7 +82,6 @@ RU
 ![howToLaunch_browser1](img/howToLaunchBrowser/howToLaunch_browser1.png)<br>
 2. Разархивируйте проект в любое удобное место. Откройте его в редакторе кода, если это нужно.
 
-![howToLaunch_browser2](img/howToLaunchBrowser/howToLaunch_browser2.png)
 </details>
 
 </details>
