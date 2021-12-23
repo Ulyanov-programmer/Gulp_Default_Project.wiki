@@ -6,15 +6,15 @@ EN
 
 1. Copy the path to the repository, **not forgetting to specify the branch you are interested in**. 
 
-![howToLaunch_vsc1](/readmeFiles/howToLaunchVSCode/howToLaunch_vsc1.png)
+![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc1.png)
 
 2. Start Visual Studio Code, where by selecting the Explorer item, select **Clone repository**. 
 
-![howToLaunch_vsc1](/readmeFiles/howToLaunchVSCode/howToLaunch_vsc2.png)
+![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc2.png)
 
 3. In the pop-up window, enter the previously copied path to the repository and select the folder where you want to save the files. 
 
-![howToLaunch_vsc1](/readmeFiles/howToLaunchVSCode/howToLaunch_vsc3.png)
+![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc3.png)
 
 > *Make sure that the path to the project folder is specified in the terminal!* <br>
 *And Make sure you have Python installed (most likely you will need version 2.7, if a newer one is installed, you may have to uninstall it).*
@@ -23,7 +23,7 @@ EN
 
 5. If there are no errors in the process, you will see something like this: 
 
-![howToLaunch_vsc1](/readmeFiles/howToLaunchVSCode/howToLaunch_vsc4.png)
+![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc4.png)
 
 6. Start Gulp from the terminal by entering the ``gulp`` command.
 <br> If this command doesn't work (you probably wouldn't find it), try installing **gulp-cli** via ``npm -g install gulp-cli``.
@@ -42,17 +42,16 @@ RU
 <br>
 
 1. Скопируйте путь к репозиторию, **не забыв указать интересующую вас ветку**. 
-![картинка](img/howToLaunchBrowser/howToLaunch_browser1.png)
 
-![howToLaunch_vsc1](/readmeFiles/howToLaunchVSCode/howToLaunch_vsc1.png)
+![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc1.png)
 
 2. Запустите Visual Studio Code, где, выбрав элемент Explorer, выберите **Clone repository**.
 
-![howToLaunch_vsc1](/readmeFiles/howToLaunchVSCode/howToLaunch_vsc2.png)
+![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc2.png)
 
 3. Во всплывающем окне введите ранее скопированный путь к репозиторию и выберите папку, в которой вы хотите сохранить файлы. 
 
-![howToLaunch_vsc1](/readmeFiles/howToLaunchVSCode/howToLaunch_vsc3.png)
+![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc3.png)
 
 > *Убедитесь, что в терминале vs code указан путь **к папке проекта!***
 > <br>
@@ -62,7 +61,7 @@ RU
 
 5. Если в процессе выполнения команды всё пойдёт по плану, вы увидите что-то вроде этого: 
 
-![howToLaunch_vsc1](/readmeFiles/howToLaunchVSCode/howToLaunch_vsc4.png)
+![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc4.png)
 
 6. Запустите Gulp введя команду ``gulp``.
 *Если команда не сработает (ответит что-то вроде "не найдена такая команда"), попробуйте установить **gulp-cli**, введя ``npm -g install gulp-cli``.*
