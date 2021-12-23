@@ -35,10 +35,10 @@ EN
 <summary>Via ZIP</summary>
 1. Download the project **via ZIP**. 
 
-![howToLaunch_browser1](/readmeFiles/howToLaunchBrowser/howToLaunch_browser1.png)<br>
+![howToLaunch_browser1](img/howToLaunchBrowser/howToLaunch_browser1.png)<br>
 2. Unzip the project to any convenient place. Open it in a code editor if needed.
 
-![howToLaunch_browser2](/readmeFiles/howToLaunchBrowser/howToLaunch_browser2.png)
+![howToLaunch_browser2](img/howToLaunchBrowser/howToLaunch_browser2.png)
 </details>
 
 RU
@@ -80,10 +80,10 @@ RU
 <summary>Как архив</summary>
 1. Скачайте архив с проектом. 
 
-![howToLaunch_browser1](/readmeFiles/howToLaunchBrowser/howToLaunch_browser1.png)<br>
+![howToLaunch_browser1](img/howToLaunchBrowser/howToLaunch_browser1.png)<br>
 2. Разархивируйте проект в любое удобное место. Откройте его в редакторе кода, если это нужно.
 
-![howToLaunch_browser2](/readmeFiles/howToLaunchBrowser/howToLaunch_browser2.png)
+![howToLaunch_browser2](img/howToLaunchBrowser/howToLaunch_browser2.png)
 </details>
 
 </details>
