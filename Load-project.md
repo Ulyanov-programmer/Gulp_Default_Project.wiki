@@ -4,7 +4,7 @@ EN
 <summary>VS Code</summary>
 <br>
 
-1. Copy the path to the repository, **not forgetting to specify the branch you are interested in**. 
+1. Copy the path to the repository. 
 
 ![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc1.png)
 
@@ -46,7 +46,7 @@ RU
 <summary>VS Code</summary>
 <br>
 
-1. Скопируйте путь к репозиторию, **не забыв указать интересующую вас ветку**. 
+1. Скопируйте путь к репозиторию. 
 
 ![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc1.png)
 
