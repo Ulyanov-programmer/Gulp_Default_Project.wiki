@@ -33,7 +33,7 @@ EN
 
 <details>
 <summary>Via ZIP</summary><br>
-1. Download the project **via ZIP**. 
+1. Download the project via ZIP. 
 
 ![howToLaunch_browser1](img/howToLaunchBrowser/howToLaunch_browser1.png)<br>
 2. Unzip the project to any convenient place. Open it in a code editor if needed.
