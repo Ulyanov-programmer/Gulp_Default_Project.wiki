@@ -32,7 +32,7 @@ EN
 </details>
 
 <details>
-<summary>Via ZIP</summary>
+<summary>Via ZIP</summary><br>
 1. Download the project **via ZIP**. 
 
 ![howToLaunch_browser1](img/howToLaunchBrowser/howToLaunch_browser1.png)<br>
@@ -77,7 +77,7 @@ RU
 </details>
 
 <details>
-<summary>Как архив</summary>
+<summary>Как архив</summary><br>
 1. Скачайте архив с проектом. 
 
 ![howToLaunch_browser1](img/howToLaunchBrowser/howToLaunch_browser1.png)<br>
