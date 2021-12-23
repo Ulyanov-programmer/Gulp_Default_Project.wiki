@@ -1,6 +1,6 @@
 > ## Get Started
 
-- **Load project**
+- **[Load Project](https://github.com/Ulyanov-programmer/Default_Project/wiki/Load-project)**
 - **Adding fonts**
 - **Adding images**
 - **Configuration gulpfile**
