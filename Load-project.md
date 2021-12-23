@@ -42,7 +42,7 @@ RU
 <br>
 
 1. Скопируйте путь к репозиторию, **не забыв указать интересующую вас ветку**. 
-![картинка](img\howToLaunchBrowser\howToLaunch_browser1.png)
+![картинка](img/howToLaunchBrowser/howToLaunch_browser1.png)
 
 ![howToLaunch_vsc1](/readmeFiles/howToLaunchVSCode/howToLaunch_vsc1.png)
 
