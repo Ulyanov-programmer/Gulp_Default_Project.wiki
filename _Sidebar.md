@@ -1,9 +1,9 @@
 > ## Get Started
 
-- **[Load Project](https://github.com/Ulyanov-programmer/Default_Project/wiki/Load-project)**
-- **[Adding fonts](https://github.com/Ulyanov-programmer/Default_Project/wiki/Adding-fonts)**
-- **[Adding images](https://github.com/Ulyanov-programmer/Default_Project/wiki/Adding-images)**
-- **Configuration gulpfile**
+- **[Load Project](//github.com/Ulyanov-programmer/Default_Project/wiki/Load-project)**
+- **[Adding fonts](//github.com/Ulyanov-programmer/Default_Project/wiki/Adding-fonts)**
+- **[Adding images](//github.com/Ulyanov-programmer/Default_Project/wiki/Adding-images)**
+- **[Configuring gulpfile](//github.com/Ulyanov-programmer/Default_Project/wiki/Configuring-gulpfile)**
 - **Slider**
 - **Launch**
 
