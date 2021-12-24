@@ -1,4 +1,5 @@
 I am using **sass** instead of scss preprocessor. I know that I am a pervert.
+Don't forget to install the extension for working with .sass files.
 
 And now a little about the rules that are used to work in the template.
 
