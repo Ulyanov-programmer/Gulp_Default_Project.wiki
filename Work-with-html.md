@@ -3,7 +3,7 @@ Working with html here isn't much different from working without gulp, but I hav
 Pages are assembled from parts, these parts have the .htm extension. If you are going to create a new page, use the .html extension.<br>
 Portions of the page are connected using the fileInclude plugin according to the following template:
 <pre>
-@@include ('_ block.htm', {
+@@include ('_block.htm', {
 // optional parameters like
 // "optionName": "value",
 })
