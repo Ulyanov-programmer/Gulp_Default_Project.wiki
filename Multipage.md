@@ -6,7 +6,7 @@ Before creating many pages, I recommend:
 This is done like this:
   * On a connection page:
   <pre>
-  @@include ('_file.htm', {
+  @@include ('_YOURFILE.htm', {
   'scriptGeneral': true,
   'styleTwo': false,
   })
@@ -14,7 +14,7 @@ This is done like this:
 
   **Note. Values ​​must be placed on every page, except for "snippets" with the .htm extension.**
 
-  * On a file.htm:
+  * On a _YOURFILE.htm:
   <pre>
   @@if (scriptGeneral) {<script type="module" src="scripts/scriptGeneral.js"></script>}
   @@if (styleTwo) {Markdown won't let me put a link to the stylesheet here ¯\_(ツ)_/¯}
