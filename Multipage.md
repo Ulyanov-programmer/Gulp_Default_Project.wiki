@@ -1,7 +1,7 @@
 Sooner or later you will start making multi-page sites, there are many pitfalls, but I tried to simplify the process.
 
 Before creating many pages, I recommend:
-* Separate style and script files for general and specific pages.
+* Separate your style and script files for general and specific pages.
 * Work with fileInclude to quickly change include files.
 This is done like this:
   * On a connection page:
@@ -17,7 +17,7 @@ This is done like this:
   * On a file.htm:
   <pre>
   @@if (scriptGeneral) {<script type="module" src="scripts/scriptGeneral.js"></script>}
-  @@if (styleTwo) {<link rel="stylesheet" href="css/styleTwo.min.css">}
+  @@if (styleTwo) {Markdown won't let me put a link to the stylesheet here ¯\_(ツ)_/¯}
   </pre>
 
 Thus, by changing the true and false values, you can quickly change the include files for the pages.
