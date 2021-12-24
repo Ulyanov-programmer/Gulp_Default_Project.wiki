@@ -20,7 +20,7 @@
 > ## Work
 
 - **[With HTML](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-html)**
-- **With sass**
+- **[With SASS](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-sass)**
 - **With javascript**
 
 
