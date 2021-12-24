@@ -25,4 +25,4 @@
   - [Creating and rewriting modules](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-javascript#i-want-to-create-my-own-module-or-edit-an-existing-one)
 
 
-### Multipage
+### [Multipage](//github.com/Ulyanov-programmer/Default_Project/wiki/Multipage)
