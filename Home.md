@@ -1,4 +1,4 @@
-> ## Get Started
+## Get Started
 
 - **[Load and launch project](//github.com/Ulyanov-programmer/Default_Project/wiki/Load-and-launch-project)**
   - [Loading](https://github.com/Ulyanov-programmer/Default_Project/wiki/Load-and-launch-project#loading)
@@ -17,11 +17,11 @@
     - [I want use another slider](//github.com/Ulyanov-programmer/Default_Project/wiki/Slider#what-if-i-want-to-add-another-slider)
     - [Customize sliders](//github.com/Ulyanov-programmer/Default_Project/wiki/Slider#where-can-i-add-and-customize-my-sliders)
 
-> ## Work
+## Work
 
 - **[With HTML](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-html)**
 - **[With SASS](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-sass)**
 - **With javascript**
 
 
-> ### Multipage
+### Multipage
