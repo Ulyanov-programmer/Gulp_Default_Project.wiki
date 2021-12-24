@@ -22,6 +22,7 @@
 - **[With HTML](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-html)**
 - **[With SASS](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-sass)**
 - **[With JavaScript](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-javascript)**
+  - [Creating and rewriting modules](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-javascript#i-want-to-create-my-own-module-or-edit-an-existing-one)
 
 
 ### Multipage
