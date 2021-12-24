@@ -2,7 +2,7 @@
 
 - **[Load Project](https://github.com/Ulyanov-programmer/Default_Project/wiki/Load-project)**
 - **[Adding fonts](https://github.com/Ulyanov-programmer/Default_Project/wiki/Adding-fonts)**
-- **Adding images**
+- **[Adding images](https://github.com/Ulyanov-programmer/Default_Project/wiki/Adding-images)**
 - **Configuration gulpfile**
 - **Launch**
 
