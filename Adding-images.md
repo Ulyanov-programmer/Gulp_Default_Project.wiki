@@ -1,4 +1,4 @@
-1. Upload images (including GIFs).
+1. Download images (including GIFs).
 2. Place them in the `#src/img` folder. Put them in different folders inside #src/img, don't be lazy.
 3. After running gulp, you will see that the images in the resulting folder have been compressed and converted to `.webp` format (excluding those that were already .webp or .svg).
 
