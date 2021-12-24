@@ -10,7 +10,7 @@ You see something similar to this:
 
 Yes, i'm using a mixin to connect.
 Customize it (if necessary) according to the template:
-`FontCodeName/FileNameFont/FontWeight/FontStyle`
+`FontCodeName/FontFileName/FontWeight/FontStyle`
 
 
 
