@@ -21,7 +21,7 @@
 
 - **[With HTML](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-html)**
 - **[With SASS](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-sass)**
-- **With javascript**
+- **[With JavaScript](//github.com/Ulyanov-programmer/Default_Project/wiki/Work-with-javascript)**
 
 
 ### Multipage
