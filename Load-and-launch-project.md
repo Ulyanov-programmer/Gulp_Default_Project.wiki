@@ -16,16 +16,6 @@
 
 ![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc3.png)
 
-> Make sure: <br>
-> Path **to the project folder** is specified in the terminal! <br>
-> You have Python installed (most likely you will need version 2.7, if a newer one is installed, you may have to uninstall it).
-
-4. Enter terminal (**ctrl + j** or **view** -> **terminal**) ``npm i`` command.
-
-5. If there are no errors in the process, you will see something like this: 
-
-![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc4.png)
-
 </details>
 
 <details>
@@ -53,15 +43,6 @@
 
 ![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc3.png)
 
-> *Убедитесь, что в терминале vs code указан путь **к папке проекта.*** <br>
-> *Убедитесь так же в том, что у вас установлен Python (скорее всего, вам понадобится версия 2.7, если установлена более новая, возможно, вам придется ее удалить).*
-
-4. Откройте терминал (**ctrl + j** или **вид** -> **терминал**), введите ``npm i``
-
-5. Если в процессе выполнения команды всё пойдёт по плану, вы увидите что-то вроде этого: 
-
-![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc4.png)
-
 <br>
 </details>
 
@@ -79,12 +60,31 @@
 # Launch
 [EN]
 
+> Make sure: <br>
+> Path **to the project folder** is specified in the terminal! <br>
+> You have Python installed (most likely you will need version 2.7, if a newer one is installed, you may have to uninstall it).
+
+Enter in the terminal (**ctrl + j** or **view** -> **terminal**) ``npm i`` command.
+
+If there are no errors in the process, you will see something like this: 
+
+![howToLaunch_vsc1] (img/howToLaunchVSCode/howToLaunch_vsc4.png)
+
 Start Gulp from the terminal by entering the ``gulp`` command.
 <br> (*If this command doesn't work (you find something like "this command do not founded"), try installing **gulp-cli** via ``npm -g install gulp-cli``*)
 <br> A window with the main page of the project will open in the browser by default (*if it does not load correctly, you may need to update it using* ***ctrl + f5***).
 
 [RU]
 
-Запустите терминал. Затем, запустите Gulp введя команду ``gulp``
+> *Убедитесь, что в терминале vs code указан путь **к папке проекта.*** <br>
+> *Убедитесь так же в том, что у вас установлен Python (скорее всего, вам понадобится версия 2.7, если установлена более новая, возможно, вам придется ее удалить).*
+
+Откройте терминал (в vs code **ctrl + j** или **вид** -> **терминал**), введите ``npm i``
+
+Если в процессе выполнения команды всё пойдёт по плану, вы увидите что-то вроде этого: 
+
+![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc4.png)
+
+Затем, запустите Gulp введя в терминале команду ``gulp``
 (*Если команда не сработает (ответит нечто вроде "не найдена такая команда"), попробуйте установить **gulp-cli**, введя ``npm -g install gulp-cli``*)
 <br> Окно с главной страницей проекта будет открыта в вашем браузере по умолчанию (*если всё-таки не откроется, попробуйте перезагрузить её используя* ***ctrl + f5***)
