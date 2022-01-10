@@ -68,7 +68,7 @@ Enter in the terminal (**ctrl + j** or **view** -> **terminal**) ``npm i`` comma
 
 If there are no errors in the process, you will see something like this: 
 
-![howToLaunch_vsc1] (img/howToLaunchVSCode/howToLaunch_vsc4.png)
+![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc4.png)
 
 Start Gulp from the terminal by entering the ``gulp`` command.
 <br> (*If this command doesn't work (you find something like "this command do not founded"), try installing **gulp-cli** via ``npm -g install gulp-cli``*)
