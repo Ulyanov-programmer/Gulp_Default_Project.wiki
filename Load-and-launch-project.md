@@ -1,5 +1,5 @@
 # Loading
-[EN]
+**[EN]**
 
 <details>
 <summary>VS Code</summary>
@@ -27,7 +27,7 @@
 
 </details>
 
-[RU]
+**[RU]**
 
 <details>
 <summary>VS Code</summary>
@@ -58,11 +58,9 @@
 </details>
 
 # Launch
-[EN]
+**[EN]**
 
-> Make sure: <br>
-> Path **to the project folder** is specified in the terminal! <br>
-> You have Python installed (most likely you will need version 2.7, if a newer one is installed, you may have to uninstall it).
+> Make sure: path **to the project folder** is specified in the terminal!
 
 Enter in the terminal (**ctrl + j** or **view** -> **terminal**) ``npm i`` command.
 
@@ -71,13 +69,12 @@ If there are no errors in the process, you will see something like this:
 ![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc4.png)
 
 Start Gulp from the terminal by entering the ``gulp`` command.
-<br> (*If this command doesn't work (you find something like "this command do not founded"), try installing **gulp-cli** via ``npm -g install gulp-cli``*)
+<br> (*If this command doesn't work (you find something like "this command do not founded"), try installing **gulp-cli** via ``npm -g install gulp-cli``* )
 <br> A window with the main page of the project will open in the browser by default (*if it does not load correctly, you may need to update it using* ***ctrl + f5***).
 
-[RU]
+**[RU]**
 
-> *Убедитесь, что в терминале vs code указан путь **к папке проекта.*** <br>
-> *Убедитесь так же в том, что у вас установлен Python (скорее всего, вам понадобится версия 2.7, если установлена более новая, возможно, вам придется ее удалить).*
+> *Убедитесь, что в терминале vs code указан путь **к папке проекта.***
 
 Откройте терминал (в vs code **ctrl + j** или **вид** -> **терминал**), введите ``npm i``
 
@@ -86,5 +83,5 @@ Start Gulp from the terminal by entering the ``gulp`` command.
 ![howToLaunch_vsc1](img/howToLaunchVSCode/howToLaunch_vsc4.png)
 
 Затем, запустите Gulp введя в терминале команду ``gulp``
-(*Если команда не сработает (ответит нечто вроде "не найдена такая команда"), попробуйте установить **gulp-cli**, введя ``npm -g install gulp-cli``*)
+(*Если команда не сработает (ответит нечто вроде "не найдена такая команда"), попробуйте установить **gulp-cli**, введя ``npm -g install gulp-cli``* )
 <br> Окно с главной страницей проекта будет открыта в вашем браузере по умолчанию (*если всё-таки не откроется, попробуйте перезагрузить её используя* ***ctrl + f5***)
