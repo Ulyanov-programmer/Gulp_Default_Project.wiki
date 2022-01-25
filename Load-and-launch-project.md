@@ -6,7 +6,7 @@
 <br>
 
 1. Copy the path to the repository:
-`https://github.com/Ulyanov-programmer/Default_Project.git`
+`https://github.com/Ulyanov-programmer/Gulp_Default_Project.git`
 
 2. Start Visual Studio Code, where by selecting the Explorer item, select **Clone repository**. 
 
@@ -33,7 +33,7 @@
 <summary>VS Code</summary>
 <br>
 
-1. Скопируйте путь к репозиторию: `https://github.com/Ulyanov-programmer/Default_Project.git`
+1. Скопируйте путь к репозиторию: `https://github.com/Ulyanov-programmer/Gulp_Default_Project.git`
 
 2. Запустите Visual Studio Code, где, выбрав элемент Explorer, выберите **Clone repository**.
 
