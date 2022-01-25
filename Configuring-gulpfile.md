@@ -1,7 +1,6 @@
 It would be strange if the assembly of the project could not be customized, right?
 
-In fact, the build should work fine without customization, but if you're so curious...<br>
-Okay, go in the `gulpfile.js`.
+In fact, the build should work fine without customization, but if you're so curious...
 
 
 ### Slider
