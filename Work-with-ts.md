@@ -18,7 +18,7 @@ FsNavmenu.burgerActiveClass = 'active'
 
 ## Where is my documentation?
 
-I use TSDoc for this (however comments from script files, non-compressed modules will be moved to the result folder).
+I use TSDoc for this (however comments from script files and non-compressed modules will be moved to the result folder).
 The documentation mainly deals with class constructors and arguments, which you can see when creating classes from modules.
 
 ## I want to create my own module or edit an existing one
